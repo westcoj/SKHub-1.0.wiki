@@ -12,7 +12,7 @@ I’ll need your github accounts so I can add you as collab. Added Josh
 
 Jamie:
 
-Josh: 
+**Josh**: My weakest area in this project will probably be the client-server communication. Data communication was my weakest class in the program, and being a large part of the application, it will give me an opportunity to learn more and get more practice in. 
 
 **Anticipation of Growth Areas**
 
@@ -79,6 +79,16 @@ As these base features are met the opportunity to add extended features will ari
 -Friends sharing a service, but not all purchasing the media. (This would likely fall under radio/streaming laws which generally require a high number of listener hours so typically wouldn’t affect a single user or even a single family)
 
 -Depending on how the user hosts the server, this can leave holes in their network attackers can exploit. Though this product doesn’t do this on its own, many users may seek to go this route, is that our responsibility.
+
+-2.2 Maintain high standards of professional competence, conduct, and ethical practice.
+We are going to continue to reflect on and improve the application as a group all the while, learning new things and improving in some areas as individuals.
+
+-3.3 Manage personnel and resources to enhance the quality of working life.
+Since we all have other classes, jobs, etc., it will be important for us to communicate and work around these obstacles without pushing too much of the project on any one or two people.
+
+-3.5 Create Opportunities for members of the group to grow as professionals.
+We all have areas we are stronger in and will likely lean towards those but giving each other a chance to branch out and improve in an area we struggle in now is also an important aspect of the project.
+
 
 Prospectus Grading Rubric (100)
 On-time establishment of project portal on GitHub, initial journal entries, github bootcamp screenshot posted  (10)
