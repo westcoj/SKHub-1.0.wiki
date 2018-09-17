@@ -1,5 +1,12 @@
---Previous Entries will be Re-Added when I return home and can import them--
+8-28-18
 
-9/3/2018 (1 Hour)
+Discussed with group ideas and planning for project (1 hour)
+Worked on project prospectus (1 hour)
 
-Set up github wiki, fixed up some of the prospectus. Made status report of what's needed for now.
+9/3/2018 
+
+Set up github wiki, fixed up some of the prospectus. Made status report of what's needed for now. (1 Hour)
+
+9/17/2018
+
+Returned from trip abroad and spoke with team about new requirements.
