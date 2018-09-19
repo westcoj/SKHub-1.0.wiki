@@ -1,4 +1,4 @@
-Total Hours: 6
+Total Hours: 7
 
 ***
 
@@ -25,3 +25,9 @@ Returned from trip abroad and spoke with team about new requirements. (1 hour)
 9/18/2018
 
 Shored up feasibility report since I returned from my trip. Added any information necessary. (2 hours)
+
+***
+
+9/19/2018
+
+Cleaned up feasibility report for final production. (1 hour)
