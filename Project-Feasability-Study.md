@@ -38,6 +38,7 @@ Firstly, as of now there are no plans to use separate storage databases along wi
  
 The structure of this project is very simple and requires few steps between different parts of the application. A user will open their device and be greeted with a UI that is the front end of the client application. The client speaks directly to the server, which can either be managed by the user directly or through the client. The client will use a separate part of the application to handle media interactions such as pausing or playing a song. As mentioned before the protocol for handling data communication has not been fully decided upon but will likely be a standard option. Depending on speed and security needs, it may be efficient to use a higher-level protocol for communication rather than defining something new. A diagram of the system structure is provided below.
  
+![](https://imgur.com/a/UKk5WTI)
  
 **Development**
 
