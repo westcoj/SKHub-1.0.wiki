@@ -90,7 +90,7 @@ By using branches in git, any work done as individuals can be brought together h
  
 Testing will be done in three phases at the end of each sprint. There will be manual tests, unit tests, and system tests. Phase one will be testing the application on the localhost. Phase two is testing over a network, introducing possible errors and packet loss. Phase three will be testing between networks and will be the ideal use of the application.
  
-Sprint Plan & Deliverables
+**Sprint Plan & Deliverables**
 
 
 ----
