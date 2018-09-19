@@ -41,7 +41,7 @@ The structure of this project is very simple and requires few steps between diff
 ![](https://i.imgur.com/fwYQchH.png)
  
 For the UI, we have an ideal state that we would like to reach. However, before we accomplish that, we want to ensure that functionality is working properly. The minimum viable product that we wish to offer is below. It allows the user to listen to songs, know information about what song is playing, skip songs, and change the volume. 
-
+![](https://imgur.com/818BSmR)
 ![](https://imgur.com/f7VonIq)
 
 A more advanced design is below. This also incorporates a menu at the top, a tracking bar at the bottom that will allow the user to see how far along the song is, and a side menu. The side menu shows what songs are up next and what songs have already been played. The side menu might be changed later on to incorporate more seamlessly into the design of the application.
