@@ -1,12 +1,14 @@
-8-28-18
+Total Hours: 6
 
+8-28-18
 Discussed with group ideas and planning for project (1 hour)
 Worked on project prospectus (1 hour)
 
 9/3/2018 
-
 Set up github wiki, fixed up some of the prospectus. Made status report of what's needed for now. (1 Hour)
 
 9/17/2018
+Returned from trip abroad and spoke with team about new requirements. (1 hour)
 
-Returned from trip abroad and spoke with team about new requirements.
+9/18/2018
+Shored up feasibility report since I returned from my trip. Added any information necessary. (2 hours)
