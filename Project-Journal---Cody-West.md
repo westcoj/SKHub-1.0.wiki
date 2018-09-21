@@ -1,4 +1,4 @@
-Total Hours: 7
+Total Hours: 9
 
 ***
 
@@ -31,3 +31,10 @@ Shored up feasibility report since I returned from my trip. Added any informatio
 9/19/2018
 
 Cleaned up feasibility report for final production. (1 hour)
+
+
+***
+
+9/20/18
+
+Cleaned up new code for project. Commenting and moving portions around for better readability. (2 hours)
