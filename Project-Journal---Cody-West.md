@@ -1,4 +1,4 @@
-Total Hours: 9
+Total Hours: 15
 
 ***
 
@@ -38,3 +38,21 @@ Cleaned up feasibility report for final production. (1 hour)
 9/20/18
 
 Cleaned up new code for project. Commenting and moving portions around for better readability. (2 hours)
+
+
+***
+
+9/21/18
+
+Error checking and manual testing of cleaned code. Fixed any issues found. (3 hours)
+
+
+***
+
+9/22/18
+
+Worked on Admin commands and Directory options for client and server. Recursive directory
+functionality added. (3 hours)
+
+
+***
