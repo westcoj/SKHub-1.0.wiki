@@ -1,4 +1,4 @@
-Total Hours: 15
+Total Hours: 21
 
 ***
 
@@ -56,3 +56,12 @@ functionality added. (3 hours)
 
 
 ***
+
+9/25/18
+
+Worked on new basic GUI, displaying music list, playlist file storage, media functionality, re-arranging client
+code to mesh with GUI system (6 hours)
+
+
+***
+
