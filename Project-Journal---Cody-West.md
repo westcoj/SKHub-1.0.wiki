@@ -1,4 +1,4 @@
-Total Hours: 21
+Total Hours: 29
 
 ***
 
@@ -65,3 +65,9 @@ code to mesh with GUI system (6 hours)
 
 ***
 
+9/26/18
+
+Worked on playlist settings, more GUI displays, shuffle functions, tinytag implementation, and lots of troubleshooting. Various encoding errors, everywhere. Tested over network before going back to local. Need to look at tinytag alternatives at is handles higher bit-rates poorly. (8 Hours)
+
+
+***
