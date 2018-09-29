@@ -9,3 +9,13 @@ Python tutorial (1.5 hours)
 **September 4, 2018**
 
 Work on/finish project prospectus (1 hour)
+
+...
+
+**September 27, 2018**
+
+Design and test possible database structures for playlist implementation (2 hours)
+
+**September 28, 2018**
+
+Write and test functions and queries for playlist (3 hours)
