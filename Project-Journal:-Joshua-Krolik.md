@@ -12,6 +12,10 @@ Work on/finish project prospectus (1 hour)
 
 ...
 
+**September 25, 2018**
+
+Search for security options such as pycryptodome for encrypting files. (1 hour)
+
 **September 27, 2018**
 
 Design and test possible database structures for playlist implementation (2 hours)
