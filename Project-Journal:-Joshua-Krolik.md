@@ -18,8 +18,8 @@ Search for security options such as pycryptodome for encrypting files. (1 hour)
 
 **September 27, 2018**
 
-Design and test possible database structures for playlist implementation (2 hours)
+Design and test possible database structures for playlist implementation (1.5 hours)
 
 **September 28, 2018**
 
-Write and test functions and queries for playlist (3 hours)
+Write and test functions and queries for playlist (3.5 hours)
