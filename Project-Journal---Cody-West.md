@@ -1,4 +1,4 @@
-Total Hours: 35
+Total Hours: 37
 
 ***
 
@@ -79,9 +79,16 @@ Worked on TinyTag troubleshooting and researching. Odd error with certain bit ra
 
 ***
 
-9/29/18
+9/28/18
 
 Researched database options and implementations. Tested out basic database functions for managing playlists. A couple code tweaks. (3 Hours)
+
+
+***
+
+9/29/18
+
+Working on playlist mangagment through db and GUI. New and Delete functions completed. Edit will come later. (2 hours)
 
 
 ***
