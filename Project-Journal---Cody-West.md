@@ -1,4 +1,4 @@
-Total Hours: 32
+Total Hours: 35
 
 ***
 
@@ -75,6 +75,13 @@ Worked on playlist settings, more GUI displays, shuffle functions, tinytag imple
 9/27/18
 
 Worked on TinyTag troubleshooting and researching. Odd error with certain bit rates and duration, made a workaround for now as other libraries for metadata aren't satisfactory. Fixed some issues in GUI methods, and cleaned up a little bit of code. (3 hours)
+
+
+***
+
+9/29/18
+
+Researched database options and implementations. Tested out basic database functions for managing playlists. A couple code tweaks. (3 Hours)
 
 
 ***
