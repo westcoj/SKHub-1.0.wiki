@@ -1,4 +1,4 @@
-Total Hours: 37
+Total Hours: 40
 
 ***
 
@@ -90,5 +90,6 @@ Researched database options and implementations. Tested out basic database funct
 
 Working on playlist mangagment through db and GUI. New and Delete functions completed. Edit will come later. (2 hours)
 
+Testing out different UI options and layouts. Worked on playlist management and editing. Need to write a execute many method and see how that does time wise. (3 hours)
 
 ***
