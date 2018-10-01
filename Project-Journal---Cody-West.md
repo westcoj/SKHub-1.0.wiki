@@ -93,3 +93,10 @@ Working on playlist mangagment through db and GUI. New and Delete functions comp
 Testing out different UI options and layouts. Worked on playlist management and editing. Need to write a execute many method and see how that does time wise. (3 hours)
 
 ***
+
+9/30/18
+
+Worked on more playlist options, loading and better db performance times. Switched up GUI a bit to display more metadata, and fixed anything that broke. Considering a popup window or expanded tab for metadata display, which should be easy as switching the current display to a different frame.(3 hours)
+
+
+***
