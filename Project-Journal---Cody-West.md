@@ -1,4 +1,4 @@
-Total Hours: 40
+Total Hours: 43
 
 ***
 
