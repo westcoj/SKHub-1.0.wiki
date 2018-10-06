@@ -1,4 +1,4 @@
-Total Hours: 43
+Total Hours: 46
 
 ***
 
@@ -98,5 +98,8 @@ Testing out different UI options and layouts. Worked on playlist management and 
 
 Worked on more playlist options, loading and better db performance times. Switched up GUI a bit to display more metadata, and fixed anything that broke. Considering a popup window or expanded tab for metadata display, which should be easy as switching the current display to a different frame.(3 hours)
 
-
 ***
+
+10/6/18
+
+Wrote up sprint report 1, fixed a couple bug issues from previous GUI changes. Tomorrow will look into getting what's written prepped for easy distribution and creating presentation, code will likely only work on Windows OS. (3 hours)
