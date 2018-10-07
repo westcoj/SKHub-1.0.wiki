@@ -23,3 +23,11 @@ Design and test possible database structures for playlist implementation (1.5 ho
 **September 28, 2018**
 
 Write and test functions and queries for playlist (3.5 hours)
+
+**October 1, 2018**
+
+Look into/fiddle with better ways for playlist structure (2 hours)
+
+**October 5, 2018** 
+
+Looked into options to create app on Android devices. (1 hour)
