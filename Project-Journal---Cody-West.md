@@ -1,4 +1,4 @@
-Total Hours: 47
+Total Hours: 51
 
 ***
 
@@ -105,3 +105,9 @@ Worked on more playlist options, loading and better db performance times. Switch
 Wrote up sprint report 1, fixed a couple bug issues from previous GUI changes. Tomorrow will look into getting what's written prepped for easy distribution and creating presentation, code will likely only work on Windows OS. (3 hours)
 
 Created presentation for sprint report 1, integrated report data. (1 hour)
+
+***
+
+10/7/18
+
+Prepped code for deployment for the report tomorrow. Learned how to build executable and deploy them. (4 hours)
