@@ -1,8 +1,7 @@
 Team SounderKin Sprint Report One
-Cody W, Jamie P, Josh K
- 
 
-[Sprint One Presentation](https://docs.google.com/presentation/d/1OMC58CJgT8V3YEZrwDrnEIBrPuDBANmtcewkmJbS0HI/edit?usp=sharing)
+Cody W, Jamie P, Josh K
+
 
 **Overview**
 
