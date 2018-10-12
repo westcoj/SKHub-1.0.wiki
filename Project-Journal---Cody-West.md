@@ -1,4 +1,4 @@
-Total Hours: 51
+Total Hours: 53
 
 ***
 
@@ -111,3 +111,9 @@ Created presentation for sprint report 1, integrated report data. (1 hour)
 10/7/18
 
 Prepped code for deployment for the report tomorrow. Learned how to build executable and deploy them. (4 hours)
+
+***
+
+10/12/18
+
+Met with josh for our meeting and went over various topics (see slack), also wrote up a quick description of the meeting for Jamie. (2 hours)
