@@ -31,3 +31,15 @@ Look into/fiddle with better ways for playlist structure (2 hours)
 **October 5, 2018** 
 
 Looked into options to create app on Android devices. (1 hour)
+
+**October 12, 2018**
+
+Meeting, went over code and future tasks. (1 hour)
+
+Looked into media player and environment options for android app. Set up environment. (3 hours)
+
+.
+
+.
+
+Total (15.5 hours)
