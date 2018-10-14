@@ -117,3 +117,9 @@ Prepped code for deployment for the report tomorrow. Learned how to build execut
 10/12/18
 
 Met with josh for our meeting and went over various topics (see slack), also wrote up a quick description of the meeting for Jamie. (2 hours)
+
+***
+
+10/13/18
+
+Commented and cleaned up a bit of the code so it's easier to understand. Though the GUI I don't want to spend too much time going over as its likely to change. (1 hour)
