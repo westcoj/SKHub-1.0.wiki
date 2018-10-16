@@ -38,13 +38,20 @@ Meeting, went over code and future tasks. (1 hour)
 
 Looked into media player and environment options for android app. Set up environment. (3 hours)
 
-
 **October 13, 2018**
 
 Setting up environment (cont.) Ran into a couple problems. (2 hours)
 
-.
+**October 15, 2018**
+
+Made a practice android app. (2 hours)
+
+Group meeting, discuss weekly goals. (1 hour)
+
+Start android app (1 hour)
 
 .
 
-Total (17.5 hours)
+.
+
+Total (21.5 hours)
