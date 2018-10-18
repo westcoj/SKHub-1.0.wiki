@@ -50,8 +50,12 @@ Group meeting, discuss weekly goals. (1 hour)
 
 Start android app (1 hour)
 
-.
+**October 17, 2018**
+
+Translating python code into Java. (3 hours)
 
 .
 
-Total (21.5 hours)
+.
+
+Total (24.5 hours)
