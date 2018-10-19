@@ -54,8 +54,12 @@ Start android app (1 hour)
 
 Translating python code into Java. (3 hours)
 
-.
+**October 18, 2018**
+
+Refreshing on Data Com and translating sending and receiving data on sending and receiving data. (2.5 hours)
 
 .
 
-Total (24.5 hours)
+.
+
+Total (27 hours)
