@@ -1,4 +1,4 @@
-Total Hours: 55
+Total Hours: 56
 
 ***
 
@@ -123,6 +123,12 @@ Met with josh for our meeting and went over various topics (see slack), also wro
 10/13/18
 
 Commented and cleaned up a bit of the code so it's easier to understand. Though the GUI I don't want to spend too much time going over as its likely to change. (1 hour)
+
+***
+
+10/15/18
+
+Group meeting, discuss weekly goals. (1 hour)
 
 ***
 
