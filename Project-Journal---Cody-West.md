@@ -1,4 +1,4 @@
-Total Hours: 54
+Total Hours: 55
 
 ***
 
@@ -123,3 +123,12 @@ Met with josh for our meeting and went over various topics (see slack), also wro
 10/13/18
 
 Commented and cleaned up a bit of the code so it's easier to understand. Though the GUI I don't want to spend too much time going over as its likely to change. (1 hour)
+
+***
+
+10/20/18
+
+Made more detailed issues in git, modified playlist name entry to be more secure and accept various name entries. (1 hour)
+
+
+***
