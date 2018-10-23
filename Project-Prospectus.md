@@ -1,16 +1,10 @@
-New Repo: https://github.com/westcoj/SKHub-1.0
-
-Josh’s github: https://github.com/krolikj
-
-I’ll need your github accounts so I can add you as collab. Added Josh
-
 **Team Description**
 
 **Technical Strengths**
 
 **Cody**: I am a computer science major with outside work in other areas. I’m looking to establish a career in data communication software or network infrastructure. My interests mostly surround data manipulation on a lower level and how it can be used inside applications. I also put time into looking at other infrastructure technologies such as microservices and managing applications such as Docker. I worked as an information technology intern at Gentex which gave me a much more solid understanding of what businesses are looking for in their applications. My preferred languages are Python and Java.
 
-Jamie:
+**Jamie**: I am a cs major with most of my expertise in C and java development. I am more well versed in front facing applications and event based architecture work. I have a firm foundation in Amazon Web Services and C# thanks to my internship and job as a Software Developer at Amway. I am also branching out into automation within my job and that has given me some expertise in creating batched jobs or scripts that can be run. 
 
 **Josh**: My weakest area in this project will probably be the client-server communication. Data communication was my weakest class in the program, and being a large part of the application, it will give me an opportunity to learn more and get more practice in. 
 
@@ -18,7 +12,7 @@ Jamie:
 
 **Cody**: My weakest area is definitely GUI and GUI management. I have a lot to learn about creating UI for users in ways that appeal to the largest customer base. For most projects users will only ever deal with the GUI so it’s an important piece to know. I also believe I will gain more knowledge of secure data transfer and higher level protocols for that as well.
 
-Jamie:
+**Jamie**: My weakest area within this project will be understanding and upkeeping the interaction between the client and the server. Python is one of my weakest languages. I also struggle with some data communication subjects so I expect to at least gain a somewhat firmer understand of how it works throughout this project. 
 
 **Josh**: My weakest area in this project will probably be the client-server communication. Data communication was my weakest class in the program, and being a large part of the application, it will give me an opportunity to learn more and get more practice in. 
 
