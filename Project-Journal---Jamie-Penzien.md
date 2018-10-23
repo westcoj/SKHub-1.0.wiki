@@ -12,3 +12,24 @@ _Gained Access to GitHub._ Finished writing Feasibility document. Made slide dec
 
 ## September 18, 2018 -- 1 Hr. 
 Made Mockups for Feasibility document. Updated Wiki page. 
+
+## September 24, 2018 -- 30 Mins.
+Drafted out a GUI that could be used in the future. Followed the example found here. 
+
+## October 4, 2018 -- 30 Mins. 
+Tried incorporating song display within above mentioned GUI. 
+
+## October 7, 2018 -- 30 Mins. 
+Checked on Sprint Presentation. Reviewed content for presentation. Ditched my above work on the GUI since Cody had done GUI work himself. 
+
+## October 15, 2018 -- 1 Hr. 
+Group meeting. Discussed how to communicate better. Split up tasks for the group to complete. 
+
+## October 20, 2018 -- 1 Hr. 30 Mins.
+Tried getting a feature where the side panel could display or not display working. Determined it was not as effective as a menu item - changing the task so that it's a button on the lower right hand corner now instead. 
+
+## October 22, 2018 -- 1 Hr. 
+Group meeting. Discussed progress and tasks that were going to be completed within the next week. Next meeting in one week. 
+
+## October 22, 2018 -- 3 Hr. 
+Updated ZenHub, updated Prospectus, updating journal, creating branch for my work, updating button display within GUI, and going through old code for show/hide side panel and figuring out what to keep or trash. 
