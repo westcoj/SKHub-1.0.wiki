@@ -58,8 +58,18 @@ Translating python code into Java. (3 hours)
 
 Refreshing on Data Com and translating sending and receiving data on sending and receiving data. (2.5 hours)
 
-.
+**October 20, 2018**
+
+Few quick error fixes (.5 hours)
+
+**October 22, 2018**
+
+Group meeting discussing upcoming goals and progress (1 hour)
+
+Data com coding and media player research and partial implementation (2.5 hours)
 
 .
 
-Total (27 hours)
+.
+
+Total (31 hours)
