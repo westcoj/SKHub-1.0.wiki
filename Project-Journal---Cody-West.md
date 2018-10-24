@@ -1,4 +1,4 @@
-Total Hours: 56
+Total Hours: 59
 
 ***
 
@@ -136,5 +136,18 @@ Group meeting, discuss weekly goals. (1 hour)
 
 Made more detailed issues in git, modified playlist name entry to be more secure and accept various name entries. (1 hour)
 
+
+***
+
+10/22/18
+
+Group meeting, discuss weekly goals. (1 hour)
+
+
+***
+
+10/24/18
+
+Worked on user commands and admin commands process. Exit signal for server to escape listening loop. Modified various small parts of code. (2 hours)
 
 ***
