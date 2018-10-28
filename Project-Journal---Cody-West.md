@@ -1,4 +1,4 @@
-Total Hours: 64
+Total Hours: 67
 
 ***
 
@@ -157,3 +157,10 @@ Worked on user commands and admin commands process. Exit signal for server to es
 Worked on admin commands from client to server. Exit, restart, and port changes. Issues with configparser came up, fixed those. (3 hours)
 
 More work on commands. Stat commands and connection settings. Fix up random stuff that I found. (2 hours)
+
+
+***
+
+10/28/18
+
+Worked on the song cache for the client, and how to handle files. Made edits to playlist management and added enhancements (shuffle now continues from song that was selected before). Made other small edits to streamline and fix issues (3 hours)
