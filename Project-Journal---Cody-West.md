@@ -1,4 +1,4 @@
-Total Hours: 59
+Total Hours: 62
 
 ***
 
@@ -151,3 +151,7 @@ Group meeting, discuss weekly goals. (1 hour)
 Worked on user commands and admin commands process. Exit signal for server to escape listening loop. Modified various small parts of code. (2 hours)
 
 ***
+
+10/27/18
+
+Worked on admin commands from client to server. Exit, restart, and port changes. Issues with configparser came up, fixed those. (3 hours)
