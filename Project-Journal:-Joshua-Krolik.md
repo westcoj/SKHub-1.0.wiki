@@ -68,8 +68,22 @@ Group meeting discussing upcoming goals and progress (1 hour)
 
 Data com coding and media player research and partial implementation (2.5 hours)
 
-.
+**October 28, 2018**
+
+Learning and setting up Android networking permissions, test connection to server, debug (4 hours)
+
+**October 29, 2018**
+
+Meeting with group, discussing goals and upcoming sprint date. (1 hour)
+
+Testing send and receive functions, look into bugs. (1.5 hours)
+
+**October 31, 2018**
+
+Debug send and receive functions (5 hours ouch)
 
 .
 
-Total (31 hours)
+.
+
+Total (42.5 hours)
