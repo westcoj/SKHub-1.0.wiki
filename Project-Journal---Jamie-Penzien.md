@@ -33,3 +33,17 @@ Group meeting. Discussed progress and tasks that were going to be completed with
 
 ## October 22, 2018 -- 3 Hr. 
 Updated ZenHub, updated Prospectus, updating journal, creating branch for my work, updating button display within GUI, and going through old code for show/hide side panel and figuring out what to keep or trash. 
+
+## October 27, 2018 -- 2 Hr.
+Show hide side list of music working. Buttons updated. Began mockups for app logo and the layout we'd want for the file menu. 
+
+## October 28, 2018 -- 2 Hr.
+Started working on song display and displaying tracker on song slider. Changed initial launch message so it doesn't display an error message and instead gently prompts user to enter info. 
+
+## October 29, 2018 -- 1 Hr.
+Group meeting. Scheduled at 5:00pm. Cody & Josh showed up at 5:30pm. 
+
+## October 31, 2018 -- 3 Hr. 
+Trying to get song tracker working. Made app logo using Photoshop. Embedded logo within Windows app frame as it runs (can't test because I run OS). 
+Didn't get far in progress - uploading MVP to GH because Cody need to link any GUI changes early before the sprint demo. 
+I'm going to keep working on my tasks for this sprint but the changes won't be reflect within the sprint demo since he needed the changes by tonight. 
