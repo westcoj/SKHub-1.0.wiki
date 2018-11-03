@@ -1,4 +1,4 @@
-Total Hours: 67
+Total Hours: 68
 
 ***
 
@@ -164,3 +164,9 @@ More work on commands. Stat commands and connection settings. Fix up random stuf
 10/28/18
 
 Worked on the song cache for the client, and how to handle files. Made edits to playlist management and added enhancements (shuffle now continues from song that was selected before). Made other small edits to streamline and fix issues (3 hours)
+
+***
+
+10/29/18
+
+Met with group to discuss goals. (1 hour)
