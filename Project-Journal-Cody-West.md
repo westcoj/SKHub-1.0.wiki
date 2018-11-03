@@ -170,3 +170,9 @@ Worked on the song cache for the client, and how to handle files. Made edits to 
 10/29/18
 
 Met with group to discuss goals. (1 hour)
+
+***
+
+11/2/18
+
+Looked over Jamie's code to understand any changes she made, and got her version of GUI working. Worked on combining my GUI edits with Jamie's to restore functionality. Fixed some minor errors, and other little things. (3 hours)
