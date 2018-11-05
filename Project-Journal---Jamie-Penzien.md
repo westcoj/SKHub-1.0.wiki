@@ -47,3 +47,6 @@ Group meeting. Scheduled at 5:00pm. Cody & Josh showed up at 5:30pm.
 Trying to get song tracker working. Made app logo using Photoshop. Embedded logo within Windows app frame as it runs (can't test because I run OS). 
 Didn't get far in progress - uploading MVP to GH because Cody need to link any GUI changes early before the sprint demo. 
 I'm going to keep working on my tasks for this sprint but the changes won't be reflect within the sprint demo since he needed the changes by tonight. 
+
+## November 4, 2018 -- 3 Hrs.
+I worked on the Sprint 2 report, slides, and stuff to finalize the demo like merging the changes Cody proposed for my branch. 
