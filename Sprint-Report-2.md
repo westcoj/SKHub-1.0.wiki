@@ -10,7 +10,7 @@ Team Sounderkin is aiming to provide an application that can be used to play mus
 
 This report describes the attributes related to sprint reports in the form of progress observations and reflections, problems encountered and projected progress.
 
-** Intended Progress **
+**Intended Progress**
 
 ***
 
@@ -93,7 +93,7 @@ The next sprint will mainly focus on making the playlist window appear modern li
 
 ** Burndown Chart **
 
-Located [here.](https://imgur.com/a/0sHLL0m)
+![](https://imgur.com/a/0sHLL0m)
 
 ***
 
