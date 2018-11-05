@@ -1,4 +1,4 @@
-Total Hours: 71
+Total Hours: 73
 
 ***
 
@@ -176,3 +176,10 @@ Met with group to discuss goals. (1 hour)
 11/2/18
 
 Looked over Jamie's code to understand any changes she made, and got her version of GUI working. Worked on combining my GUI edits with Jamie's to restore functionality. Fixed some minor errors, and other little things. (3 hours)
+
+
+***
+
+11/4/18
+
+Worked on presentation material for sprint two. (2 hours)
