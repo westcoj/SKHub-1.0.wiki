@@ -93,7 +93,7 @@ The next sprint will mainly focus on making the playlist window appear modern li
 
 **Burndown Chart**
 
-![](https://imgur.com/a/0sHLL0m)
+![](https://imgur.com/djMhcJN)
 
 ***
 
