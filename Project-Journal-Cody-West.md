@@ -183,3 +183,10 @@ Looked over Jamie's code to understand any changes she made, and got her version
 11/4/18
 
 Worked on presentation material for sprint two. (2 hours)
+
+
+***
+
+11/5/18
+
+Tested presentation code, found a few issues inside and fixed them. Implemented new connection set up and playlist song index placement functionality. Changed how server settings are changed and server restarted. (3 hours)
