@@ -82,8 +82,20 @@ Testing send and receive functions, look into bugs. (1.5 hours)
 
 Debug send and receive functions (5 hours ouch)
 
-.
+**November 1. 2018**
+
+File handling (2 hours)
+
+**November 4, 2018**
+
+Sprint 2 write up and power point (1 hour)
+
+**November 5, 2018**
+
+Testing demo. Write User comm functions (2.5 hours)
 
 .
 
-Total (42.5 hours)
+.
+
+Total (48 hours)
