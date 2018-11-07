@@ -190,3 +190,10 @@ Worked on presentation material for sprint two. (2 hours)
 11/5/18
 
 Tested presentation code, found a few issues inside and fixed them. Implemented new connection set up and playlist song index placement functionality. Changed how server settings are changed and server restarted. (3 hours)
+
+
+***
+
+11/6/18
+
+Met with Josh to discuss weekly and sprint goals. Jamie was unable to attend but called later on to discuss. (1 hour)
