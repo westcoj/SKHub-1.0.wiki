@@ -1,4 +1,4 @@
-Total Hours: 77
+Total Hours: 78
 
 ***
 
@@ -197,3 +197,10 @@ Tested presentation code, found a few issues inside and fixed them. Implemented 
 11/6/18
 
 Met with Josh to discuss weekly and sprint goals. Jamie was unable to attend but called later on to discuss. (1 hour)
+
+
+***
+
+11/7/18
+
+Met with the Professor who gave advice on options to add to the project and what to do about legal situations. (1 hour)
