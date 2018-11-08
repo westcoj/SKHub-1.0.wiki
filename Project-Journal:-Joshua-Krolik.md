@@ -106,4 +106,4 @@ UI work, design layout, learn to switch activities, etc. (2 hours)
 
 .
 
-Total (48 hours)
+Total (50 hours)
