@@ -94,6 +94,14 @@ Sprint 2 write up and power point (1 hour)
 
 Testing demo. Write User comm functions (2.5 hours)
 
+**November 6, 2018**
+
+Meeting, discussing upcoming goals and bug fixes. (1 hour)
+
+**November 7, 2018**
+
+UI work, design layout, learn to switch activities, etc. (2 hours)
+
 .
 
 .
