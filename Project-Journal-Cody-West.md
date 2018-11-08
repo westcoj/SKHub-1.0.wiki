@@ -1,4 +1,4 @@
-Total Hours: 78
+Total Hours: 83
 
 ***
 
@@ -204,3 +204,12 @@ Met with Josh to discuss weekly and sprint goals. Jamie was unable to attend but
 11/7/18
 
 Met with the Professor who gave advice on options to add to the project and what to do about legal situations. (1 hour)
+
+
+***
+
+11/8/18
+
+Fixed issue with local host connection, and integrated mutagen successfully to incoporate song duration. Streaming music however isn't going to be as smooth. Best option with current code is to download 10s chunks and play each one continuously, but I worry how that could be affected and create choppy playback. Plus it's a lot of cutting and putting back together. (3 hours)
+
+Researched into alternative server protocols to use. Both SFTP or HTTP (with optional ssl) would be viable options. MediaCtrl comes with a load uri function so will need to test that. (2 hours)
