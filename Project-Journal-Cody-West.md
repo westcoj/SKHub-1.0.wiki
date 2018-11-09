@@ -1,4 +1,4 @@
-Total Hours: 83
+Total Hours: 85
 
 ***
 
@@ -213,3 +213,5 @@ Met with the Professor who gave advice on options to add to the project and what
 Fixed issue with local host connection, and integrated mutagen successfully to incoporate song duration. Streaming music however isn't going to be as smooth. Best option with current code is to download 10s chunks and play each one continuously, but I worry how that could be affected and create choppy playback. Plus it's a lot of cutting and putting back together. (3 hours)
 
 Researched into alternative server protocols to use. Both SFTP or HTTP (with optional ssl) would be viable options. MediaCtrl comes with a load uri function so will need to test that. (2 hours)
+
+More research into HTTP/FTP and secure options. Not sure if generating keys and certificates in app is something that should be done, need to get some advice on that part. Otherwise looks promising to change the server protocol. (2 hours)
