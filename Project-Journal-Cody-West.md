@@ -1,4 +1,4 @@
-Total Hours: 85
+Total Hours: 90
 
 ***
 
@@ -215,3 +215,10 @@ Fixed issue with local host connection, and integrated mutagen successfully to i
 Researched into alternative server protocols to use. Both SFTP or HTTP (with optional ssl) would be viable options. MediaCtrl comes with a load uri function so will need to test that. (2 hours)
 
 More research into HTTP/FTP and secure options. Not sure if generating keys and certificates in app is something that should be done, need to get some advice on that part. Otherwise looks promising to change the server protocol. (2 hours)
+
+
+***
+
+11/9/18
+
+Worked on the HTTP versions of the application. Managed to talk to the professor about what's expected regarding security, who said not to worry about messing with ssl for the scope of the project. Custom server now starts up and talks to http version of GUI/Client. Thankfully that wasn't too difficult to manage since most of the methods are modular. Seeking works by having files keep track of their own length, since the player doens't have that info itself. I'd like to try out other players and see if they're better at this. From what I've read the wx.MediaCtrl should support streaming from URI (and seems to do so), but the docs themselves don't say directly. Making sure that the client/gui could be used with any other http server by using file transfers, not just the custom one I made. (5 hours)
