@@ -1,4 +1,4 @@
-Total Hours: 90
+Total Hours: 92
 
 ***
 
@@ -222,3 +222,10 @@ More research into HTTP/FTP and secure options. Not sure if generating keys and 
 11/9/18
 
 Worked on the HTTP versions of the application. Managed to talk to the professor about what's expected regarding security, who said not to worry about messing with ssl for the scope of the project. Custom server now starts up and talks to http version of GUI/Client. Thankfully that wasn't too difficult to manage since most of the methods are modular. Seeking works by having files keep track of their own length, since the player doens't have that info itself. I'd like to try out other players and see if they're better at this. From what I've read the wx.MediaCtrl should support streaming from URI (and seems to do so), but the docs themselves don't say directly. Making sure that the client/gui could be used with any other http server by using file transfers, not just the custom one I made. (5 hours)
+
+
+***
+
+11/10/18
+
+Worked on HTTP server code to be more robust and functional. Added console interaction and threading HTTP server for better feel. Will continue to work on this. (2 hours)
