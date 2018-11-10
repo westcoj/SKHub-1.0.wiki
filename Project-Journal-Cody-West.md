@@ -1,4 +1,4 @@
-Total Hours: 94
+Total Hours: 96
 
 ***
 
@@ -231,3 +231,5 @@ Worked on the HTTP versions of the application. Managed to talk to the professor
 Worked on HTTP server code to be more robust and functional. Added console interaction and threading HTTP server for better feel. Will continue to work on this. (2 hours)
 
 Continued work on HTTP settings. Better error catching and modifying code to work with standard http servers. (2 hours)
+
+More work with HTTP files. Allowed for more customization options and started setting up batch download code. (2 hours)
