@@ -1,4 +1,4 @@
-Total Hours: 96
+Total Hours: 99
 
 ***
 
@@ -233,3 +233,5 @@ Worked on HTTP server code to be more robust and functional. Added console inter
 Continued work on HTTP settings. Better error catching and modifying code to work with standard http servers. (2 hours)
 
 More work with HTTP files. Allowed for more customization options and started setting up batch download code. (2 hours)
+
+Worked on more functionality, batch downloads now an option. Have to add batch loading in later. (3 hours)
