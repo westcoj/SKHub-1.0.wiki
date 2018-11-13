@@ -1,4 +1,4 @@
-Total Hours: 99
+Total Hours: 102
 
 ***
 
@@ -235,3 +235,17 @@ Continued work on HTTP settings. Better error catching and modifying code to wor
 More work with HTTP files. Allowed for more customization options and started setting up batch download code. (2 hours)
 
 Worked on more functionality, batch downloads now an option. Have to add batch loading in later. (3 hours)
+
+
+***
+
+11/12/18
+
+Group meeting to discuss what was done and goals for this week. (1 hour)
+
+
+***
+
+11/13/18
+
+Looked into web app possibilities and various node API's that could be used. (2 hours)
