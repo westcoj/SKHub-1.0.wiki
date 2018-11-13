@@ -110,8 +110,14 @@ Make connection page and music player (3 hours)
 
 Rework UI using fragments (2 hours)
 
-.
+**November 12, 2018**
+
+Group meeting (1 hour)
+
+Communication between fragments and some functionality (3 hours)
 
 .
 
-Total (55 hours)
+.
+
+Total (59 hours)
