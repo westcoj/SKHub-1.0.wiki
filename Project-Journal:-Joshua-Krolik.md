@@ -102,7 +102,7 @@ Meeting, discussing upcoming goals and bug fixes. (1 hour)
 
 UI work, design layout, learn to switch activities, etc. (2 hours)
 
-November 8, 2018**
+**November 8, 2018**
 
 Make connection page and music player (3 hours)
 
