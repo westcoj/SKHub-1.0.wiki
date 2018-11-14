@@ -1,4 +1,4 @@
-Total Hours: 102
+Total Hours: 105
 
 ***
 
@@ -249,3 +249,5 @@ Group meeting to discuss what was done and goals for this week. (1 hour)
 11/13/18
 
 Looked into web app possibilities and various node API's that could be used. (2 hours)
+
+Started working on learning web app development and creating some basic functionalities. Interesting to work with but takes time. Server builds SKFiles array from given directory before launching. (3 hours)
