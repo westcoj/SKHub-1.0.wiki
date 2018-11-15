@@ -1,4 +1,4 @@
-Total Hours: 105
+Total Hours: 109
 
 ***
 
@@ -251,3 +251,11 @@ Group meeting to discuss what was done and goals for this week. (1 hour)
 Looked into web app possibilities and various node API's that could be used. (2 hours)
 
 Started working on learning web app development and creating some basic functionalities. Interesting to work with but takes time. Server builds SKFiles array from given directory before launching. (3 hours)
+
+
+
+***
+
+11/14/18
+
+Started learning CSS and HTML along with implementing a Amplitude.js player. Once i can build something linking the directory builder to properly feed Amplitude should be easy. But I've never done web development beyond graphic rendering, so it's taking time. Don't see the point in committing until I've got something usable.(4 hours)
