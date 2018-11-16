@@ -1,4 +1,4 @@
-Total Hours: 109
+Total Hours: 111
 
 ***
 
@@ -259,3 +259,10 @@ Started working on learning web app development and creating some basic function
 11/14/18
 
 Started learning CSS and HTML along with implementing a Amplitude.js player. Once i can build something linking the directory builder to properly feed Amplitude should be easy. But I've never done web development beyond graphic rendering, so it's taking time. Don't see the point in committing until I've got something usable.(4 hours)
+
+
+***
+
+11/15/18
+
+Learning more about HTML/CSS and how Amplitude works. (2 hours)
