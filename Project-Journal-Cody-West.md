@@ -1,4 +1,4 @@
-Total Hours: 111
+Total Hours: 115
 
 ***
 
@@ -266,3 +266,8 @@ Started learning CSS and HTML along with implementing a Amplitude.js player. Onc
 11/15/18
 
 Learning more about HTML/CSS and how Amplitude works. (2 hours)
+
+
+***
+
+Looked into react as an option, though I don't think I have the time it takes to fully understand react within the remaining capstone time. In addition, more elements will have to be built separately, so for now I'll come up with an acceptable looking node version, then if I can figure it out, move into react. (4 hours)
