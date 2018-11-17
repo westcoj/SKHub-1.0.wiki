@@ -1,4 +1,4 @@
-Total Hours: 115
+Total Hours: 117
 
 ***
 
@@ -270,4 +270,13 @@ Learning more about HTML/CSS and how Amplitude works. (2 hours)
 
 ***
 
+11/16/18
+
 Looked into react as an option, though I don't think I have the time it takes to fully understand react within the remaining capstone time. In addition, more elements will have to be built separately, so for now I'll come up with an acceptable looking node version, then if I can figure it out, move into react. (4 hours)
+
+
+***
+
+11/17/18
+
+So from my understanding this won't be something I'm able to do all dynamically. I'll need to talk to someone more experienced tan me in web development. I can build the player with proper songs if I paste in a generated list, or I can build a list of files server side, but then I have to build the elements one by one. The first option is preferred, but maybe someone knows something I don't. (2 hours)
