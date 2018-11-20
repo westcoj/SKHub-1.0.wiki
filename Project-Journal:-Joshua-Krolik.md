@@ -116,8 +116,30 @@ Group meeting (1 hour)
 
 Communication between fragments and some functionality (3 hours)
 
-.
+**November 13, 2018**
+
+Look into sqlite in android (1 hour)
+
+**November 14, 2018**
+
+Write SKMedia for database connection and playlist queries (2 hours)
+
+**November 15, 2018**
+
+Button functionality for playlist and testing (1 hour)
+
+**November 16, 2018**
+
+Debugging SKMedia buttons (2 hours)
+
+**November 19, 2018**
+
+Meeting with group (1 hour)
+
+Write http connection methods(2 hours)
 
 .
 
-Total (59 hours)
+.
+
+Total (68 hours)
