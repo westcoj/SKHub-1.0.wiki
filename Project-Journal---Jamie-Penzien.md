@@ -1,3 +1,5 @@
+Jamie Penzien Progress Journal - total hrs: 32.5
+
 ## August 28, 2018 -- 1 Hr.
 Discussed Cody's idea for the project. Determined potential features. Cody has a head start on the project so he's going to upload what he has later. Lay out rough outline for prospectus. Determine areas we want to work in (front end vs. back end). 
 
@@ -50,3 +52,18 @@ I'm going to keep working on my tasks for this sprint but the changes won't be r
 
 ## November 4, 2018 -- 3 Hrs.
 I worked on the Sprint 2 report, slides, and stuff to finalize the demo like merging the changes Cody proposed for my branch. 
+
+## November 7, 2018 -- 1 Hr.
+Worked on displaying song and fixing personal Mac issue. Fixed part of issue but now running into another issue when playing songs. Won't be working on much until after Monday since I have a big test.
+
+## November 12, 2018 -- 1 Hr.
+Worked on changing playlist screen. Mocked out design. Began implementation. 
+
+## November 16, 2018 -- 1 Hr.
+Working on playlist page more. Now there's a dropdown menu and you don't have to open a 2nd page to edit a playlist. 
+
+## November 17, 2018 -- 6 Hrs.
+Playlist page 3/4 done. Hotkeys done. File menu done. Right click implementation began. Still having personal issue when playing songs on mac. I'm taking my work CPU home on Tues. so I will try to complete my tasks over Thanksgiving break when I have a windows machine. 
+
+## November 19, 2018 -- 30 Mins.
+Creating new branch for code and updating journals. 
