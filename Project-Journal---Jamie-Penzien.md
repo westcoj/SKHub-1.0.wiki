@@ -1,4 +1,4 @@
-Jamie Penzien Progress Journal - total hrs: 32.5
+Jamie Penzien Progress Journal - total hrs: 33.5
 
 ## August 28, 2018 -- 1 Hr.
 Discussed Cody's idea for the project. Determined potential features. Cody has a head start on the project so he's going to upload what he has later. Lay out rough outline for prospectus. Determine areas we want to work in (front end vs. back end). 
@@ -65,5 +65,5 @@ Working on playlist page more. Now there's a dropdown menu and you don't have to
 ## November 17, 2018 -- 6 Hrs.
 Playlist page 3/4 done. Hotkeys done. File menu done. Right click implementation began. Still having personal issue when playing songs on mac. I'm taking my work CPU home on Tues. so I will try to complete my tasks over Thanksgiving break when I have a windows machine. 
 
-## November 19, 2018 -- 30 Mins.
-Creating new branch for code and updating journals. 
+## November 19, 2018 -- 1 Hr. 30 Mins.
+Creating new branch for code and updating journals. Team meeting. 
