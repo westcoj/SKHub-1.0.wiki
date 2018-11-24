@@ -1,4 +1,4 @@
-Total Hours: 122
+Total Hours: 123
 
 ***
 
@@ -287,3 +287,10 @@ So from my understanding this won't be something I'm able to do all dynamically.
 11/23/18
 
 On vacation for break, but doing some work since we need to catch up. Managed to get some sort of webapp working, it won't look great but its there with limited functionality. If I had more time I could make something pretty decent, but I didn't have enough time or knowledge within that time. Need to work on the poster and sprint 3 report soon. Jamie's code is up but says not to download so I can't test it reliably yet. (5 hours)
+
+
+***
+
+11/24/18
+
+Created sprint report and presentation (1 hour)
