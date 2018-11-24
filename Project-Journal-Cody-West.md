@@ -1,4 +1,4 @@
-Total Hours: 117
+Total Hours: 122
 
 ***
 
@@ -280,3 +280,10 @@ Looked into react as an option, though I don't think I have the time it takes to
 11/17/18
 
 So from my understanding this won't be something I'm able to do all dynamically. I'll need to talk to someone more experienced tan me in web development. I can build the player with proper songs if I paste in a generated list, or I can build a list of files server side, but then I have to build the elements one by one. The first option is preferred, but maybe someone knows something I don't. (2 hours)
+
+
+***
+
+11/23/18
+
+On vacation for break, but doing some work since we need to catch up. Managed to get some sort of webapp working, it won't look great but its there with limited functionality. If I had more time I could make something pretty decent, but I didn't have enough time or knowledge within that time. Need to work on the poster and sprint 3 report soon. Jamie's code is up but says not to download so I can't test it reliably yet. (5 hours)
