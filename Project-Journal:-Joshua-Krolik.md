@@ -138,8 +138,24 @@ Meeting with group (1 hour)
 
 Write http connection methods(2 hours)
 
-.
+**November 20, 2018**
+
+Testing http functions (1 hour)
+
+**November 21, 2018**
+
+Debug http connection (failure to connect). Rewrite FTP file download (2 hours)
+
+**November 22, 2018**
+
+Switch code back to FTP server for demo, debugging playlist functions (4 hours)
+
+**November 24, 2018**
+
+Bug fixes, continue to work on playlists functions (2 hours)
 
 .
 
-Total (68 hours)
+.
+
+Total (77 hours)
