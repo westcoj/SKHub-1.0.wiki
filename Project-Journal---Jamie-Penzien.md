@@ -1,4 +1,4 @@
-Jamie Penzien Progress Journal - total hrs: 33.5
+Jamie Penzien Progress Journal - total hrs: 53.5
 
 ## August 28, 2018 -- 1 Hr.
 Discussed Cody's idea for the project. Determined potential features. Cody has a head start on the project so he's going to upload what he has later. Lay out rough outline for prospectus. Determine areas we want to work in (front end vs. back end). 
@@ -67,3 +67,15 @@ Playlist page 3/4 done. Hotkeys done. File menu done. Right click implementation
 
 ## November 19, 2018 -- 1 Hr. 30 Mins.
 Creating new branch for code and updating journals. Team meeting. 
+
+## November 21, 2018 -- 2 Hrs. 
+Trying to fix issue where songs won't play. 
+
+## November 24, 2018 -- 6 Hrs. 
+Fixed separate issue of calling SKMedia. Fixed existing issue with playlist so far before finishing. 
+
+## November 25, 2018 -- 8 Hrs.
+Still can't play songs. Finished playlists with robust error handling. Right click functionality - mostly implemented, running into issue with gathering file data. Started working on docs for sprint presentation. 
+
+## November 26, 2018 -- 4 Hrs.
+Updating docs for presentation, trying to fix right click functionality. 
