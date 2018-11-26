@@ -72,7 +72,7 @@ Sprint 3 is the final sprint for this project, though work may continue on the p
 
 # Burndown Chart
 
-![](https://imgur.com/Xd1avpL)
+https://imgur.com/Xd1avpL
 
 # Conclusion
 
