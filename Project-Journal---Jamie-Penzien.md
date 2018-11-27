@@ -79,3 +79,6 @@ Still can't play songs. Finished playlists with robust error handling. Right cli
 
 ## November 26, 2018 -- 4 Hrs.
 Updating docs for presentation, trying to fix right click functionality. 
+
+## November 27, 2018 -- 2 Hrs.
+Making the poster for our group.
