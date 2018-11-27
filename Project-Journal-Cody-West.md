@@ -1,4 +1,4 @@
-Total Hours: 128
+Total Hours: 130
 
 ***
 
@@ -298,3 +298,10 @@ Created sprint report and presentation (1 hour)
 Did a bit of poster mock-up work so that can get done. Worked on the webapp and adding actual functionality to it. Loads only one list that can be shuffled or not, playlist building is possible, but other things are taking focus now. Site doesn't look great but it will do. Posted what I have to a new branch. (3 hours)
 
 Worked on getting the web app ready for presentation, hard to get a feel for how its working with my bad connection. (2 hours)
+
+
+***
+
+11/27/30
+
+Worked on fixing a few bugs in the GUI. Such as hotkeys not working and the new connection not detecting a valid connection. (2 hours)
