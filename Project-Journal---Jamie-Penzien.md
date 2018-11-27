@@ -1,4 +1,4 @@
-Jamie Penzien Progress Journal - total hrs: 53.5
+Jamie Penzien Progress Journal - total hrs: 55.5
 
 ## August 28, 2018 -- 1 Hr.
 Discussed Cody's idea for the project. Determined potential features. Cody has a head start on the project so he's going to upload what he has later. Lay out rough outline for prospectus. Determine areas we want to work in (front end vs. back end). 
