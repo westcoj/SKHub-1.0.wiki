@@ -1,4 +1,4 @@
-Total Hours: 130
+Total Hours: 132
 
 ***
 
@@ -302,6 +302,8 @@ Worked on getting the web app ready for presentation, hard to get a feel for how
 
 ***
 
-11/27/30
+11/27/18
 
 Worked on fixing a few bugs in the GUI. Such as hotkeys not working and the new connection not detecting a valid connection. (2 hours)
+
+Worked on fixing hotkeys and ended up making them unable to focus as other methods weren't 100% reliable. Changed a few other things. (2 hours)
