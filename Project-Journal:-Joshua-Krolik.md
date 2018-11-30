@@ -176,7 +176,7 @@ Fixed HTTP connection issue (30 minutes)
 
 **November 29, 2018**
 
-Switch to HTTP for downloading library list and getting song files(4 hours)
+Switch to HTTP for downloading library list and getting song files. Mostly done. Couple more things to update (4 hours)
 
 Adjust music player to stream music. (30 minutes)
 
