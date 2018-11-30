@@ -316,3 +316,5 @@ Fixed up settings page so that it has error checking, proper default values, and
 11/29/18
 
 Some basic clean up of some code, and removed redundant new connection option. Implemented time tracking ability. (1 hour)
+
+Added slider click functionality. It took so little time to do it's not worth putting a time in but wanted to record its done. Used code from stack, linked it in the comments.
