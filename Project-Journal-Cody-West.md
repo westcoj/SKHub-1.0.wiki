@@ -1,4 +1,4 @@
-Total Hours: 133
+Total Hours: 134
 
 ***
 
@@ -309,3 +309,10 @@ Worked on fixing a few bugs in the GUI. Such as hotkeys not working and the new 
 Worked on fixing hotkeys and ended up making them unable to focus as other methods weren't 100% reliable. Changed a few other things. (2 hours)
 
 Fixed up settings page so that it has error checking, proper default values, and actually reports entered values back to client. It works now (1 hour)
+
+
+***
+
+11/29/18
+
+Some basic clean up of some code, and removed redundant new connection option. Implemented time tracking ability. (1 hour)
