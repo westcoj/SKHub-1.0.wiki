@@ -1,4 +1,4 @@
-Total Hours: 134
+Total Hours: 135
 
 ***
 
@@ -318,3 +318,5 @@ Fixed up settings page so that it has error checking, proper default values, and
 Some basic clean up of some code, and removed redundant new connection option. Implemented time tracking ability. (1 hour)
 
 Added slider click functionality. It took so little time to do it's not worth putting a time in but wanted to record its done. Used code from stack, linked it in the comments.
+
+Worked on batch files downloading incorrectly. Should all be fixed now, error came from filenames and album names. I don't think implementing a batch loader will happen in the course of the project. (1 hour)
