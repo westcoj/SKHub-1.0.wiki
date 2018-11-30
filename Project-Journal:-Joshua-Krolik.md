@@ -154,8 +154,34 @@ Switch code back to FTP server for demo, debugging playlist functions (4 hours)
 
 Bug fixes, continue to work on playlists functions (2 hours)
 
-.
+**November 25, 2018**
+
+Sprint 3 report and presentation prep (1 hour)
+
+**November 26, 2018**
+
+Added current playing song on Android player (30 minutes)
+
+**November 27, 2018**
+
+Fixed problem where user couldn't play music from playlists. (1 hour)
+
+Work on saving fragment states. (2 hours)
+
+**November 28, 2018**
+
+Group meeting (1 hour)
+
+Fixed HTTP connection issue (30 minutes)
+
+**November 29, 2018**
+
+Switch to HTTP for downloading library list and getting song files(4 hours)
+
+Adjust music player to stream music. (30 minutes)
 
 .
 
-Total (77 hours)
+.
+
+Total (87.5 hours)
