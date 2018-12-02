@@ -1,4 +1,4 @@
-Total Hours: 138
+Total Hours: 140
 
 ***
 
@@ -329,3 +329,10 @@ Worked on batch files downloading incorrectly. Should all be fixed now, error ca
 Going through main app and doing a better job of commenting methods and classes. (1 hour)
 
 Some work on the web app, created a custom progress bar and added marquee functionality to any titles too long for the player. (2 hours)
+
+
+***
+
+12/2/18
+
+Added playlist functionality to web player. Accidentally added folder to folder so had to delete that. (2 hours)
