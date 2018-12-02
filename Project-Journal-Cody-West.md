@@ -1,4 +1,4 @@
-Total Hours: 135
+Total Hours: 138
 
 ***
 
@@ -320,3 +320,12 @@ Some basic clean up of some code, and removed redundant new connection option. I
 Added slider click functionality. It took so little time to do it's not worth putting a time in but wanted to record its done. Used code from stack, linked it in the comments.
 
 Worked on batch files downloading incorrectly. Should all be fixed now, error came from filenames and album names. I don't think implementing a batch loader will happen in the course of the project. (1 hour)
+
+
+***
+
+12/1/18
+
+Going through main app and doing a better job of commenting methods and classes. (1 hour)
+
+Some work on the web app, created a custom progress bar and added marquee functionality to any titles too long for the player. (2 hours)
