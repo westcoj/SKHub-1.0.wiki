@@ -180,8 +180,24 @@ Switch to HTTP for downloading library list and getting song files. Mostly done.
 
 Adjust music player to stream music. (30 minutes)
 
-.
+**December 1, 2018**
+
+Fixed mutltiple music players playing on top of each other (30 minutes)
+
+**December 3, 2018**
+
+Group meeting (30 minutes)
+
+Look into more saving fragment state options. (1 hour)
+
+**December 4, 2018**
+
+Added skip next and skip previous buttons to music player and did testing. (2.5 hours)
+
+Some error handling and code cleanup (30 minutes)
 
 .
 
-Total (87.5 hours)
+.
+
+Total (92.5 hours)
