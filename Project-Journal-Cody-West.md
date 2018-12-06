@@ -1,4 +1,4 @@
-Total Hours: 141
+Total Hours: 143
 
 ***
 
@@ -343,3 +343,5 @@ Added playlist functionality to web player. Accidentally added folder to folder 
 12/5/18
 
 Added buffered progress bar to WebApp and fixed some playlist options. (1 hour)
+
+Adding some different buffered functionality to web app. Setting up webapp to run for tomorrows presentation, as well as setting up my own tablet to run the server and GUI if need be. For the duration of the presentation I will try to also run a server at home. (2 hours)
