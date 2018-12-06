@@ -1,4 +1,4 @@
-Total Hours: 140
+Total Hours: 141
 
 ***
 
@@ -336,3 +336,10 @@ Some work on the web app, created a custom progress bar and added marquee functi
 12/2/18
 
 Added playlist functionality to web player. Accidentally added folder to folder so had to delete that. (2 hours)
+
+
+***
+
+12/5/18
+
+Added buffered progress bar to WebApp and fixed some playlist options. (1 hour)
