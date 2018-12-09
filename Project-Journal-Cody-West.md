@@ -1,4 +1,4 @@
-Total Hours: 146
+Total Hours: 147
 
 ***
 
@@ -352,3 +352,10 @@ Adding some different buffered functionality to web app. Setting up webapp to ru
 12/6/18
 
 Worked on creating the final report for the project (3 hours).
+
+
+***
+
+12/7/18
+
+Misc work for final checklist, moved final report to GitHub. (1 hour)
