@@ -14,23 +14,9 @@ When a user wishes to gain access to their music library through SounderKin, the
 
 For the desktop and mobile applications (assuming the user is using the SounderKin server), the user will first have to set the server up. When the server code is ran, it will attempt to find its configuration file, and upon failing will ask the user questions on how they want the server set up, including where it should look for music files. Once configuration is set, the server starts up, keeping a console open for interactivity though it’s not needed. With the server running the user can start up either the desktop or mobile application which will also try and find a configuration file. On failing to find this file, a setup script will run allowing the user to set up their connection properly. Once the connection is verified, the user can grab the directory file, and start streaming music to their device, as well as create playlists and batch download files. A simple overview of the SounderKin system can be seen below (Figure 1).
 
+![](https://i.imgur.com/Vg2dEFM.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 # SounderKin Streaming Service
-
-
 
 ### SounderKin Server
 
@@ -52,8 +38,9 @@ As stated in the server section, the client back-end got a rather hefty overhaul
 
 Building the UI was one of the major tasks in sprint one, and continued on until the end of this project. The decision of GUI kits was between tKinter and wxPython. In the end wxPython had a better media player widget, which is the main feature of the application, and so was decided upon. The mediactrl widget is the centerpiece of the application, able to load proper URI’s fed to it, handle typical media commands, and report current attributes of the loaded media. By making use of different widgets, we managed to create a media player that can handle typical commands such as play, pause, and skips as well as more advanced ones such as shuffle, playlist options, and batch downloading. The image below (Figure 2) show the main page of the application. On the right side is the currently loaded list which the player is going through, and on the left are all the player controls.
 
+![](https://i.imgur.com/mbXt1pw.png)
 
-Figure 2: Desktop App Main Screen
+_Figure 2: Desktop App Main Screen_
 
 **Requests**
 
@@ -63,8 +50,9 @@ While the mediactrl provided by wxPython handles URI’s by itself, this only wo
 
 The latest version of the desktop application boasts a number of features that weren’t included before. A settings page allows for total control of the current session, making it easier to change on the fly. The application now includes hotkey, both for menu options and player controls. The file menu has been cleaned up with options that are more intuitive. The client now allows for specific time skips via clicking on the time bar, and the app keeps track of the current time and the max time of the current track. By using the hide list button, a user can keep the window up, but in a much more minimized view. This all put together makes for a functional music player application. In the image below, the minimized view is displayed along with some of the options and their respective hotkeys (Figure 3).
 
+![](https://i.imgur.com/VyEHNiX.png)
 
-Figure 3: Desktop Application Mini Screen with Hotkeys
+_Figure 3: Desktop Application Mini Screen with Hotkeys_
 
 ### SounderKin Files
 
@@ -84,8 +72,9 @@ In sprint three, during a ‘client meeting’ it was suggested that the applica
 
 The area labelled upcoming songs displays the next 5 songs that are in the playlist. If the shuffle function is on (the shuffle icon turns red) then these will display the next five songs that are normally after the current song, rather than the song next in the shuffle list. The playlist creation section is how a user can set a playlist of their choosing. The first drop down menu allows choices between artist, album, and default. Once one of these options are chosen, the user can pick a corresponding artist or album to load as the playlist. The final section is the time bar for the song. The grey part of the bar is the part of the song that hasn’t buffered yet, while the black coloring means that much of the song has been loaded and is ready for play. The In Play section is just an indicator of what the current song is, showing both title and artist.
 
+![](https://i.imgur.com/Ht5MuUS.png)
 
-Figure 4: Labelled Web App Screen
+_Figure 4: Labelled Web App Screen_
 
 **AmplitudeJS**
 
@@ -105,8 +94,9 @@ To create HTTP requests, the Java library HttpURLConnection was used. Similar to
 
 The Android Fragment API was used for the structure of the UI. Using fragments allowed us to create separate pages for the connection settings, music player, and the song library with tab layouts as seen on the bottom of Figure 5. This was chosen because we would be able to have all parts of the application on a single activity. In addition, it made passing data from one fragment to another, a very simple task by having all shared data pass through the main activity. The home fragment containing the main page. Here the user can view their library, select and create playlists, and shuffle their lists, select songs to play. Selected songs would send information to the main activity and switch to the music player fragment, where the sent data would then be gathered to play the song.
 
+![](https://i.imgur.com/n1db2Nt.png)
 
-Figure 5: Android App Main Screen
+_Figure 5: Android App Main Screen_
 
 #  Github Repository and Management NOT SURE IF NEEDED?
 
@@ -123,7 +113,7 @@ Finally I can certainly say I have learned another GUI toolkit. Perhaps not mast
 
 **Josh**
 
-Working in Android Studio was all new to me. I had some brief experience in mobile app development but that was using Swift. While the backend was developed using Java, I had to research and learn the Android libraries and how to develop the UI for the app. Part of the reason I decided I wanted to create the app was to show that I can develop new skills on my own.
+Working in Android Studio was all new to me. I had some brief experience in mobile app development but that was using Swift. While the back-end was developed using Java, I had to research and learn the Android libraries and how to develop the UI for the app. Part of the reason I decided I wanted to create the app was to show that I can develop new skills on my own.
 
 Going into the project, I was very weak in data communication with my only experience really being the data communication class that I struggled through. With it being such and important part of this project, I got a lot practice using TCP and HTTP. Since the desktop application was developed using python, all of the code for the mobile app had to be written separately only using the desktop app as a basic outline for the methods needed to send and receive data. I believe rewriting these methods from scratch greatly improved my abilities and understanding in data communication.
 
@@ -194,7 +184,7 @@ The future of SounderKin certainly lays in the open source direction. Since it n
 **Keys to Success**
 
 A big factor of success at GVSU is being able to be independent, not necessarily from your peers, but from the classes themselves. Being able to learn things on your own is something each class will expect of you, and capstone is the culmination of that process. Any different technology could land on your feet, and it’s just as likely there won’t be someone to teach you it as there would be. As per the syllabus itself, you’ll be using platforms you won’t be taught, but will be expected to know how to use them. This will likely lend itself to real world development, where the thing you’re working on may have no official documentation, or have no supervisor. Another factor would be to work together if possible. The amount of work expected from two or one hardly changes, and a partner can be an ideal sounding board when you run into an issue that you can’t figure out. To create a successful capstone project you must work together as well as be invested in the project and be able to teach yourself new material with or without outside intervention.
-
+
 
 
 
