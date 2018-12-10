@@ -1,4 +1,4 @@
-Total Hours: 147
+Total Hours: 149
 
 ***
 
@@ -359,3 +359,9 @@ Worked on creating the final report for the project (3 hours).
 12/8/18
 
 Misc work for final checklist, moved final report to GitHub. (1 hour)
+
+***
+
+12/9/18
+
+Worked on video materials and created video. (2 hours)
