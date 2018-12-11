@@ -351,10 +351,7 @@ Adding some different buffered functionality to web app. Setting up webapp to ru
 
 12/6/18
 
-***
-
 Worked on creating the final report for the project (3 hours).
-
 
 ***
 
