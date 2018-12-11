@@ -1,4 +1,4 @@
-Total Hours: 149
+Total Hours: 150
 
 ***
 
@@ -351,6 +351,8 @@ Adding some different buffered functionality to web app. Setting up webapp to ru
 
 12/6/18
 
+***
+
 Worked on creating the final report for the project (3 hours).
 
 
@@ -365,3 +367,9 @@ Misc work for final checklist, moved final report to GitHub. (1 hour)
 12/9/18
 
 Worked on video materials and created video. (2 hours)
+
+***
+
+12/11/18
+
+Last minute work on lightning talk and prepping demo material (1 hour)
