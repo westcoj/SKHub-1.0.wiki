@@ -1,4 +1,4 @@
-Jamie Penzien Progress Journal - total hrs: 55.5
+Jamie Penzien Progress Journal - total hrs: 62.5
 
 ## August 28, 2018 -- 1 Hr.
 Discussed Cody's idea for the project. Determined potential features. Cody has a head start on the project so he's going to upload what he has later. Lay out rough outline for prospectus. Determine areas we want to work in (front end vs. back end). 
@@ -82,3 +82,14 @@ Updating docs for presentation, trying to fix right click functionality.
 
 ## November 27, 2018 -- 2 Hrs.
 Making the poster for our group.
+
+## December 3, 2018 -- 1 Hr. 30 Mins.
+Group Meeting, short slides for presentation. 
+
+## December 6, 2018 -- 2 Hrs. 30 Mins.
+Project Day
+
+## December 12, 2018 -- 3 Hrs.
+Updating docs for presentation today, finals. 
+
+
