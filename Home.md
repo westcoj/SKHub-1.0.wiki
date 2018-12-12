@@ -100,6 +100,8 @@ _Figure 5: Android App Main Screen_
 
 #  Github Repository and Management NOT SURE IF NEEDED?
 
+**JAMIE**
+
 # Technical Growth
 
 **Cody**
