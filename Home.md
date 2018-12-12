@@ -98,9 +98,9 @@ The Android Fragment API was used for the structure of the UI. Using fragments a
 
 _Figure 5: Android App Main Screen_
 
-#  Github Repository and Management NOT SURE IF NEEDED?
+#  Github Repository and Management 
 
-**JAMIE**
+We had a master branch which we all pushed to once our changes were ready. Besides that, we created separate branches that we would use to work on our tasks. Sprint records were maintained in ZenHub. We would create tasks for ourselves at the beginning of each sprint and then mark them as done as the weeks went on. Cody acted as our product owner and directed the flow of work and what we prioritized. 
 
 # Technical Growth
 
@@ -120,6 +120,8 @@ Working in Android Studio was all new to me. I had some brief experience in mobi
 Going into the project, I was very weak in data communication with my only experience really being the data communication class that I struggled through. With it being such and important part of this project, I got a lot practice using TCP and HTTP. Since the desktop application was developed using python, all of the code for the mobile app had to be written separately only using the desktop app as a basic outline for the methods needed to send and receive data. I believe rewriting these methods from scratch greatly improved my abilities and understanding in data communication.
 
 **Jamie**
+
+I think there are two main takeaways I've learned from this project. First, my experience with python has increased and made me much more proficient in programming this language. Beforehand, I had minor exposure with Python and now I no longer need to look up methods and syntax online as I program. That was a huge plus for me. The second takeaway I had was becoming more proficient with an outside library and using it for UI changes. I'm definitely more proficient with how to design a pleasing interactive layout. 
 
 # SE Code of Ethics and Professional Practice
 
